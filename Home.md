@@ -6,6 +6,7 @@ Welcome to the KSP-KRPC-AGuS-Automatic-Guidance-System wiki!
 2. Structure
 3. Settings.ini
 4. Mission.ini
+5. Creating a UI
 5. Creating your own Guidance Unit
 6. Sequence
     1. Creating a new Sequence
