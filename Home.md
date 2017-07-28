@@ -48,7 +48,9 @@ The "default" folder contains the default values of the basic settings and missi
 
 ### 4.1 Settings.ini
 ### 4.2 Mission.ini
-Make sure that there always exists one document named "mission.ini" inside the "missions" folder.
-If you want to have more missions getting executed after each other just add more mission files.
-Make sure that you set the name of the next mission to follow in the ini file of the said missions.
-Make sure that there are no empty spaces following your inputs in the ini file, because they will lead to errors while reading there content. For more information see the 
+* Make sure that there always exists one document named "mission.ini" inside the "missions" folder.
+* If you want to have more missions getting executed after each other just add more mission files.
+* Make sure that you set the name of the next mission to follow in the ini file of the said missions.
+* Make sure that there are no empty spaces following your inputs in the ini file, because they will lead to errors while reading there content. 
+
+For more information see the 
