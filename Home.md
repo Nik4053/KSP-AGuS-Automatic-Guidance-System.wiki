@@ -43,16 +43,23 @@ The "settings" folder contains all the different settings and configurations of 
 ![settings.png](https://github.com/Nik4053/KSP-KRPC-AGuS-Automatic-Guidance-System/blob/master/wiki/images/settings.PNG)
 
 In it you can find a "default" and a "missions" folder.
-The "default" folder contains the default values of the basic settings and missions that get overwritten by your changes. The "missions" folder contains the different missions you want this software to execute. Missions containing of smaller missions are therefore supported. Just add more mission text files into this folder and see 4.2 Mission.ini.
+
+The "default" folder contains the default values of the basic settings and missions that get overwritten by your changes it is not recommended to change these files. 
+
+The "missions" folder contains the different missions you want this software to execute. Missions containing of smaller missions are therefore supported. Just add more mission text files into this folder and see 4.2 Mission.ini.
 
 
 ### 4.1 Settings.ini
 * Make sure that there always exists one document named "settings.ini" inside the "root/settings" folder. Even if it is empty.
 * Make sure that there are no empty spaces following your inputs in the ini file, because they will lead to errors while reading its content. 
+
+For more information see the [settings.ini](https://github.com/Nik4053/KSP-KRPC-AGuS-Automatic-Guidance-System/blob/master/dev/settings/default/settings.ini)
+
+
 ### 4.2 Mission.ini
 * Make sure that there always exists one document named "mission.ini" inside the "missions" folder. Even if it is empty.
 * If you want to have more missions getting executed after each other just add more mission files.
 * Make sure that you set the name of the next mission to follow in the ini file of the said missions.
 * Make sure that there are no empty spaces following your inputs in the ini file, because they will lead to errors while reading its content. 
 
-For more information see the 
+For more information see the [mission.ini](https://github.com/Nik4053/KSP-KRPC-AGuS-Automatic-Guidance-System/blob/master/dev/settings/default/mission.ini)
