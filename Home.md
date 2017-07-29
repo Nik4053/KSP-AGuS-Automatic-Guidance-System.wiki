@@ -146,6 +146,6 @@ For more information see the docs.
 ## 8. Javadoc
 
 ## 9. Contributing
-Niklas Heidenreich (Nik0405)
+Niklas Heidenreich (Nik4053)
 
 ## 10. Future plans
