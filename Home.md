@@ -1,5 +1,5 @@
 # KSP-Autopilot Wiki
-Welcome to the KSP-KRPC-AGuS-Automatic-Guidance-System wiki!
+Welcome to the KSP-AGuS-Automatic-Guidance-System wiki!
 
 ## Contents
 1. Discription
