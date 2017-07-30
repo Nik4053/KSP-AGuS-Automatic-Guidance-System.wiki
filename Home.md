@@ -144,6 +144,7 @@ This class provied a complete map containing all bodies in the system and method
 This class is one of the most important features of this programm. Every other class in this software uses these orbits to create new maneuvers, or to execute them.
 Be carefull to to confuse this with the Orbit method provided by krpc.
 Diagram:
+
 ![orbit.png](https://github.com/Nik4053/KSP-KRPC-AGuS-Automatic-Guidance-System/blob/master/wiki/images/orbit.png)
 ## 7. Logger
 The logger is made out of two parts. The html logger and the txt logger.
