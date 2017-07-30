@@ -154,3 +154,4 @@ Niklas Heidenreich (Nik4053)
 
 ## 10. Future plans
 * Raspberry Pi Zero Display-O-Tron HAT integration
+* 
