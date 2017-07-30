@@ -151,6 +151,7 @@ For more information see the docs.
 
 ## 9. Contributing
 Niklas Heidenreich (Nik4053)
+Jakob Emmerling
 
 ## 10. Future plans
 * Raspberry Pi Zero Display-O-Tron HAT integration
