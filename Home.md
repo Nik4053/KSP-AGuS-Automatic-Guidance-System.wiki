@@ -101,6 +101,8 @@ You can use different assists provided in the "assists" package. They all implem
 Your execution has to run by just using the run() method.
 
 To make your execution as clean as possible and provide an extension that everyone else can also use please use the ASSIST interface for things like special transfer. See existing classes.
+Diagram:
+![execution.png](https://github.com/Nik4053/KSP-KRPC-AGuS-Automatic-Guidance-System/blob/master/wiki/images/execution.png)
 ### 6.2 Sequence
 
 The sequence class creates a sequence in order to get from the given start orbit to the final orbit.
@@ -111,6 +113,8 @@ In short:
 * The Transfer is a sequence of maneuver that make up this transfer
 * A Maneuver is a single Burn in a specific direction at a specific time
 
+Diagram:
+![sequence diagramm.png](https://github.com/Nik4053/KSP-KRPC-AGuS-Automatic-Guidance-System/blob/master/wiki/images/sequence.png)
 #### 6.2.1 Sequence
 To make a sequence just extend the SEQUENCE class in the "sequence" package.
 The SEQUENCE class is the root of this package.
@@ -131,7 +135,8 @@ The vessel "package" provides all information about a given vessel.
 Use the VESSEL class as root.
 To get the krpc vessel class use the getVessel() method inside the VESSEL class.
 Be careful not tom confuse this with the vessel class of krpc.
-
+Diagram:
+![vessel.png](https://github.com/Nik4053/KSP-KRPC-AGuS-Automatic-Guidance-System/blob/master/wiki/images/vessel.png)
 ### 6.4 Bodies
 This class provied a complete map containing all bodies in the system and methods to search for a way to get from one body to another.
 
