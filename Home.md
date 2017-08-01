@@ -150,8 +150,8 @@ For more information see the docs.
 ## 8. Javadoc
 
 ## 9. Contributing
-Niklas Heidenreich (Nik4053)
-Jakob Emmerling
+* Niklas Heidenreich (Nik4053)
+* Jakob Emmerling
 
 ## 10. Future plans
 * Raspberry Pi Zero Display-O-Tron HAT integration
