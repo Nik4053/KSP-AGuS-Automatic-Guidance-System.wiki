@@ -166,8 +166,6 @@ For more information see the docs.
 
 ## 11. Versions
 
-# Versions
-
     Compatible versions:
     AGuS | KRPC|  KSP
     0.8.0|1.2.8|1.2.2
