@@ -156,7 +156,13 @@ For more information see the docs.
 
 ## 10. Future plans
 * Raspberry Pi Zero Display-O-Tron HAT integration
-* 
+* inclination change
+* better vessel orientation
+* planetary transfers
+* rover support
+* landing
+* docking
+* ballistic transfer
 
 ## 11. Versions
 
