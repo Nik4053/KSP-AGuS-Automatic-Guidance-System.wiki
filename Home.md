@@ -22,6 +22,7 @@ Welcome to the KSP-AGuS-Automatic-Guidance-System wiki!
 8. See the Javadoc
 9. Contributing
 10. Future plans
+11. Version compatibility
 
 ## 1. Discription
 
@@ -156,3 +157,11 @@ For more information see the docs.
 ## 10. Future plans
 * Raspberry Pi Zero Display-O-Tron HAT integration
 * 
+
+## 11. Versions
+
+# Versions
+
+    Compatible versions:
+    AGuS | KRPC|  KSP
+    0.8.0|1.2.8|1.2.2
