@@ -49,6 +49,7 @@ It is devied into four packages.
     3. The "logging" package provides a logger 
     4. The "ui" package provides different uis/guis for use with this program
 ## 3. Dependencies
+* [NHLogJava](https://github.com/Nik4053/NHLogJava)
 * KSP 1.2.2
 * [KRPC 0.3.8](http://forum.kerbalspaceprogram.com/index.php?/topic/62902-130-krpc-remote-procedure-call-server-v039-14th-june-2017/) and its dependencies
 
