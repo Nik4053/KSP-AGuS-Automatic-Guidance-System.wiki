@@ -145,9 +145,10 @@ This class provied a complete map containing all bodies in the system and method
 ### 6.5 Orbit
 This class is one of the most important features of this programm. Every other class in this software uses these orbits to create new maneuvers, or to execute them.
 Be carefull to to confuse this with the Orbit method provided by krpc.
+
 ## 7. Logger
 The logger is made out of two parts. The html logger and the txt logger.
-For more information see the docs.
+For more information see [NHLogJava](https://github.com/Nik4053/NHLogJava)
 
 ## 8. Javadoc
 
