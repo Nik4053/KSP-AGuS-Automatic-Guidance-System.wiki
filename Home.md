@@ -20,7 +20,7 @@ Welcome to the KSP-AGuS-Automatic-Guidance-System wiki!
     5. Orbit
 7. Using the Logger
 8. See the Javadoc
-9. Contributing
+9. Credits
 10. Future plans
 11. Version compatibility
 
@@ -152,7 +152,7 @@ For more information see [NHLogJava](https://github.com/Nik4053/NHLogJava)
 
 ## 8. Javadoc
 
-## 9. Contributing
+## 9. Credits
 * Niklas Heidenreich (Nik4053)
 * Jakob Emmerling
 
