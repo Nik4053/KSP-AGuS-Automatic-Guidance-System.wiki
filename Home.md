@@ -151,7 +151,7 @@ The logger is made out of two parts. The html logger and the txt logger.
 For more information see [NHLogJava](https://github.com/Nik4053/NHLogJava)
 
 ## 8. Javadoc
-
+ https://nik4053.github.io/KSP-AGuS-Automatic-Guidance-System/
 ## 9. Credits
 * Niklas Heidenreich (Nik4053)
 * Jakob Emmerling
